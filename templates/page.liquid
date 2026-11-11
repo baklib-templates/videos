@@ -164,6 +164,49 @@
     "thumb_url": "images/theme/${lang}/page_poster.png",
     "preview_image_urls": ["images/theme/${lang}/page_poster.png"],
     "sub_page_templates": [],
+    "context_schema": {
+      "key": "videos",
+      "label": "t:schema.context_schema.label",
+      "version": 1,
+      "content_types": [
+        {
+          "key": "video",
+          "label": "t:schema.context_schema.types.video.label",
+          "templates": [
+            "page"
+          ],
+          "fields": [
+            {
+              "key": "topics",
+              "label": "t:schema.context_schema.types.video.fields.topics.label",
+              "type": "tags",
+              "policy": "ai_auto"
+            },
+            {
+              "key": "summary",
+              "label": "t:schema.context_schema.types.video.fields.summary.label",
+              "type": "textarea",
+              "policy": "ai_suggest"
+            },
+            {
+              "key": "key_points",
+              "label": "t:schema.context_schema.types.video.fields.key_points.label",
+              "type": "textarea",
+              "policy": "ai_suggest"
+            }
+          ],
+          "relations": [
+            {
+              "type": "related_to",
+              "label": "t:schema.context_schema.types.video.relations.related_to.label",
+              "inverse": "related_to",
+              "cardinality": "many",
+              "policy": "suggest"
+            }
+          ]
+        }
+      ]
+    },
     "settings": [
       { "id": "title", "type": "text", "label": "t:schema.templates.page.settings.title.label" },
       { "id": "description", "type": "textarea", "label": "t:schema.templates.page.settings.description.label", "to_markdown": true },

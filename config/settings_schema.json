@@ -18,8 +18,14 @@
       "images/theme/${lang}/page_poster.png"
     ],
     "theme_languages": [
-      { "name": "中文简体", "value": "zh-CN" },
-      { "name": "English", "value": "en" }
+      {
+        "name": "中文简体",
+        "value": "zh-CN"
+      },
+      {
+        "name": "English",
+        "value": "en"
+      }
     ],
     "recommendations": {
       "color_schemas": {
@@ -177,6 +183,37 @@
         "info": "t:schema.settings_schema.custom_html.settings.footer_menu_html.info",
         "rows": 6,
         "placeholder": "t:schema.settings_schema.custom_html.settings.footer_menu_html.placeholder"
+      }
+    ]
+  },
+  {
+    "name": "t:schema.settings_schema.weixin_share.title",
+    "settings": [
+      {
+        "id": "weixin_app_id",
+        "type": "text",
+        "label": "t:schema.settings_schema.weixin_share.weixin_app_id.label",
+        "info": "t:schema.settings_schema.weixin_share.weixin_app_id.info"
+      },
+      {
+        "id": "weixin_app_secret",
+        "type": "text",
+        "label": "t:schema.settings_schema.weixin_share.weixin_app_secret.label",
+        "info": "t:schema.settings_schema.weixin_share.weixin_app_secret.info"
+      },
+      {
+        "id": "weixin_enabled",
+        "type": "checkbox",
+        "label": "t:schema.settings_schema.weixin_share.weixin_enabled.label",
+        "default": false,
+        "info": "t:schema.settings_schema.weixin_share.weixin_enabled.info"
+      },
+      {
+        "id": "weixin_debug",
+        "type": "checkbox",
+        "label": "t:schema.settings_schema.weixin_share.weixin_debug.label",
+        "default": false,
+        "info": "t:schema.settings_schema.weixin_share.weixin_debug.info"
       }
     ]
   }

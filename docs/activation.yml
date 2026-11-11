@@ -1,0 +1,16 @@
+apply: site_pages
+page_template: page
+ask_path: -/search
+arrangements:
+  - key: original
+    title: 课程沿原目录往下排
+    description: 保留目录层级，课时仍在原来的课程模块下。
+    rule: original
+  - key: top_folder
+    title: 每个顶层目录一个课程模块
+    description: 每个顶层目录成为一个模块，课时归到该模块。
+    rule: top_folder
+  - key: flat
+    title: 课时都收到首页下
+    description: 导入的课时都直接挂在首页下面。
+    rule: flat

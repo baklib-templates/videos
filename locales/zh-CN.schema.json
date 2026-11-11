@@ -1,4 +1,28 @@
 {
+  "context_schema": {
+    "label": "视频内容",
+    "types": {
+      "video": {
+        "label": "视频",
+        "fields": {
+          "topics": {
+            "label": "视频主题"
+          },
+          "summary": {
+            "label": "视频说明"
+          },
+          "key_points": {
+            "label": "内容要点"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "相关视频"
+          }
+        }
+      }
+    }
+  },
   "settings_schema": {
     "site_settings": {
       "name": "站点设置",
@@ -32,6 +56,25 @@
           "info": "显示在页脚区域，可添加导航链接。",
           "placeholder": "<a href=\"/terms\">服务条款</a>"
         }
+      }
+    },
+    "weixin_share": {
+      "title": "微信配置",
+      "weixin_app_id": {
+        "label": "开发者ID(AppID)",
+        "info": "<a href='https://mp.weixin.qq.com/cgi-bin/frame'>微信公众号/设置与开发/开发接口管理</a>中获取 "
+      },
+      "weixin_app_secret": {
+        "label": "开发者密码(AppSecret)",
+        "info": "<a href='https://mp.weixin.qq.com/cgi-bin/frame'>微信公众号/设置与开发/开发接口管理</a>中获取"
+      },
+      "weixin_enabled": {
+        "label": "是否启用微信分享",
+        "info": "提供站点页面微信分享的能力</br>请在微信公众号中配置ip白名单（ip: ${service_ip}）, 配置后将有一段时间的生效延迟。</br>检查是否开启微信分享权限，微信公众号/设置与开发/开发接口管理: <a href='https://mp.weixin.qq.com/cgi-bin/frame'>网页服务/分享接口</a>。</br>分享链接是否为卡片：从卡片形式进入分享卡片形式，链接形式进入分享链接形式；网页初始链接分享可由公司的服务号中或收藏后进行卡片分享（此规则为微信分享限制）。"
+      },
+      "weixin_debug": {
+        "label": "是否开启debug提示",
+        "info": "请仅在配置阶段开启此选项；开启后在访问前端站点时若未正确配置微信分享将自动提示错误信息"
       }
     }
   },

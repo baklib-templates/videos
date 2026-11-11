@@ -1,0 +1,70 @@
+skill:
+  version: 2
+  preset: videos
+  writer: site_pages
+  summary: 视频栏目和真实视频课时，保留会员可见内容。
+  home:
+    template: index
+    hero_fields: []
+    slots: 0
+  navigation: {}
+  site_fields:
+  - brand_name
+  - brand_slogan
+  - hero_image_url
+  page_types:
+  - template: channel.grid
+    role: channel.grid
+    writable:
+    - description
+  - template: channel
+    role: channel
+    writable:
+    - description
+  - template: feedback_error
+    role: feedback_error
+    writable: []
+  - template: feedback_error_turbo_stream
+    role: feedback_error_turbo_stream
+    writable: []
+  - template: feedback_success
+    role: feedback_success
+    writable: []
+  - template: feedback_success_turbo_stream
+    role: feedback_success_turbo_stream
+    writable: []
+  - template: index
+    role: index
+    writable: []
+  - template: page
+    role: page
+    writable:
+    - title
+    - description
+    - video_asset_url
+    - external_video_url
+    - thumb_image_url
+    - content
+    - protected_content
+  limits:
+    channels: 20
+    pages: 100
+  industries: []
+  content_model:
+    hierarchy:
+    - channel
+    - page
+    body_field: content
+    default_access: public
+    source_of_truth: site_pages
+    boundaries:
+    - 不提供付费交易、学习进度或证书系统
+  customization:
+    mode: organization_candidate
+    protected:
+    - content_model
+    - source_references
+    - permissions
+    - identity
+    - forms
+    - dam_references
