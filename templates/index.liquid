@@ -125,7 +125,7 @@
                         {%- assign ds = lesson.settings.duration_seconds | default: 0 | plus: 0 -%}
                         {%- capture dlab -%}{% render 'duration_label', seconds: ds %}{%- endcapture -%}
                         {%- assign vtype = 'article' -%}
-                        {%- if lesson.settings.video_url != blank -%}
+                        {%- if lesson.settings.video_asset_url != blank or lesson.settings.external_video_url != blank or lesson.settings.video_url != blank -%}
                           {%- assign vtype = 'video' -%}
                         {%- endif -%}
                         {% render 'content_link',
